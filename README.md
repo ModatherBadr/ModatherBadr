@@ -6,35 +6,31 @@ I am a Software Engineering student at China West Normal University, passionate 
 
 I enjoy designing databases, implementing business logic, and building secure backend applications.
 
----
+--
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Programming Languages**
-- C#
-- C++
-- SQL
+### Languages
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-**Backend Development**
-- ASP.NET Core Web API
-- RESTful API Design
-- Authentication & Authorization
-- JWT Authentication
+### Backend Development
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ADO.NET](https://img.shields.io/badge/ADO.NET-4479A1?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-**Database & Data Access**
-- Microsoft SQL Server
-- T-SQL
-- ADO.NET
-- Stored Procedures
+### Database
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-4479A1?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-**Architecture & Tools**
-- Three-Tier Architecture
-- Separation of Concerns
-- Visual Studio
-- Git & GitHub
-- Swagger / OpenAPI
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
----
+--
 
 ## 🚀 Featured Projects
 
