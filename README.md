@@ -1,3 +1,5 @@
+![Modather Badr - .NET Backend Developer](profile-banner.png)
+
 # Hi, I'm Modather Badr 👋
 
 ### Junior C# / .NET Backend Developer
