@@ -6,7 +6,7 @@ I am a Software Engineering student at China West Normal University, passionate 
 
 I enjoy designing databases, implementing business logic, and building secure backend applications.
 
---
+---
 
 ## 🛠️ Tech Stack
 
@@ -30,7 +30,7 @@ I enjoy designing databases, implementing business logic, and building secure ba
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
---
+---
 
 ## 🚀 Featured Projects
 
@@ -64,6 +64,18 @@ A desktop application designed to manage driving licenses and vehicle registrati
 **Tech Stack:** C#, .NET Framework, Windows Forms, SQL Server, ADO.NET.
 
 🔗 [View Project](https://github.com/ModatherBadr/DVLD.ds)
+
+---
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ModatherBadr&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ModatherBadr&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ModatherBadr&theme=tokyonight&hide_border=true)
 
 ---
 
