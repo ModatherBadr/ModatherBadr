@@ -32,40 +32,31 @@ I enjoy designing databases, implementing business logic, and building secure ba
 
 ---
 
+---
+
 ## 🚀 Featured Projects
 
-### 1. Appointment Booking API
+### 📅 Appointment Booking API
 
-A RESTful API that manages appointments between customers and service providers.
+A RESTful API for managing appointments between customers and service providers.
 
-**Key Features**
-- User registration and authentication
-- JWT access and refresh tokens
-- Role-based authorization
-- Provider and service management
-- Availability and time-off management
-- Appointment booking and cancellation
-- Ownership validation
+**Technologies:** C# · .NET 8 · SQL Server · ADO.NET · JWT
 
-**Tech Stack:** C#, .NET 8, SQL Server, ADO.NET, T-SQL, JWT.
+[![Appointment Booking API](https://github-readme-stats.vercel.app/api/pin/?username=ModatherBadr&repo=AppointmentBookingAPI&theme=tokyonight&hide_border=true)](https://github.com/ModatherBadr/AppointmentBookingAPI)
 
-🔗 [View Project](https://github.com/ModatherBadr/AppointmentBookingAPI)
+### 🚗 DVLD – Driving & Vehicle License Department
 
-### 2. DVLD – Driving & Vehicle License Department
-
-A desktop application designed to manage driving licenses and vehicle registrations efficiently.
+A desktop application designed to manage driving licenses and vehicle registrations.
 
 **Key Features**
-- Local and international license applications
-- License renewals
-- Driving tests management
-- Detaining and releasing licenses
+- Local and international license applications.
+- License renewals.
+- Driving tests management.
+- Detaining and releasing licenses.
 
-**Tech Stack:** C#, .NET Framework, Windows Forms, SQL Server, ADO.NET.
+**Technologies:** C# · .NET Framework · Windows Forms · SQL Server · ADO.NET
 
-🔗 [View Project](https://github.com/ModatherBadr/DVLD.ds)
-
----
+[<img src="https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github" alt="View DVLD Project" />](https://github.com/ModatherBadr/DVLD.ds)
 
 ---
 
@@ -115,3 +106,34 @@ Expected Graduation: 2028
 ---
 
 ⭐ Always learning, building, and improving as a Backend Developer.
+
+
+---
+
+---
+
+## 📫 Connect With Me
+
+I'm open to learning opportunities, internships, and Junior .NET Backend Developer positions.
+
+<p align="left">
+  <a href="https://linkedin.com/in/modather-badr-50015b43b">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/ModatherBadr">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.instagram.com/modather__badr?jplx=ZXRnMXc3czA3c2dr">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/mdthr.bdr.35983">
+    <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://x.com/T2TTYgFJZTyBRFm">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+</p>
+
+---
+
+⭐ Thanks for visiting my profile!
