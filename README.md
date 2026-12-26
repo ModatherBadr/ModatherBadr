@@ -73,7 +73,7 @@ A Windows Forms desktop application for managing driving licenses and vehicle re
 
 **Stack:** C# · .NET Framework · Windows Forms · SQL Server · ADO.NET
 
-[View DVLD on GitHub](https://github.com/ModatherBadr/DVLD.ds)
+[View DVLD on GitHub](https://github.com/ModatherBadr/DVLD-Project)
 
 ---
 
