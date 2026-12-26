@@ -47,6 +47,8 @@ A three-tier e-commerce backend API built with ASP.NET Core, SQL Server, ADO.NET
 
 **Stack:** C# · ASP.NET Core 8 · SQL Server · ADO.NET · T-SQL · JWT · Swagger
 
+![E-Commerce API Swagger Preview](https://raw.githubusercontent.com/ModatherBadr/E-Commerce-API/main/assets/swagger-overview.png)
+
 [![E-Commerce API](https://github-readme-stats.vercel.app/api/pin/?username=ModatherBadr&repo=E-Commerce-API&theme=tokyonight&hide_border=true)](https://github.com/ModatherBadr/E-Commerce-API)
 
 ### 📅 Appointment Booking API
